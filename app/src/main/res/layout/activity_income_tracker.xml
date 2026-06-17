@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:gravity="start">
+
+    <!-- Title Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Income Tracker"
+        android:textSize="24sp"
+        android:textColor="#212121"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"
+        android:gravity="start" />
+
+    <!-- Month Selection Spinner -->
+    <Spinner
+        android:id="@+id/monthSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/months"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:backgroundTint="#C5CAE9" />
+
+    <!-- Fixed Income Input -->
+    <EditText
+        android:id="@+id/fixedIncomeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Fixed Income"
+        android:inputType="numberDecimal"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:background="@android:drawable/edit_text" />
+
+    <!-- Variable Income Input -->
+    <EditText
+        android:id="@+id/variableIncomeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Variable Income"
+        android:inputType="numberDecimal"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:background="@android:drawable/edit_text" />
+
+    <!-- Add Income Button -->
+    <Button
+        android:id="@+id/btnAddIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Income"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4CAF50"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- View Income Button -->
+    <Button
+        android:id="@+id/btnViewIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Income"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2196F3"
+        android:textSize="16sp" />
+
+</LinearLayout>
